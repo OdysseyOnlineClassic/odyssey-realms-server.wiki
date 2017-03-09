@@ -1,4 +1,5 @@
 These are events that can be responded to by scripts.
+
 *CalculateStats and Skill were coded in, but are commented currently.*
 
 * AttackMonster
