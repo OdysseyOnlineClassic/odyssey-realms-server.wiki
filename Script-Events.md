@@ -1,3 +1,5 @@
+These are events that can be responded to by scripts.
+
 * AttackMonster
 * AttackPlayer
 * Broadcast
