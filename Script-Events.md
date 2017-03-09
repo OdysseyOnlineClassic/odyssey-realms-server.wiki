@@ -1,9 +1,10 @@
 These are events that can be responded to by scripts.
+*CalculateStats and Skill were coded in, but are commented currently.*
 
 * AttackMonster
 * AttackPlayer
 * Broadcast
-* CalculateStats
+* ~~CalculateStats~~
 * CatchFish
 * ChopLumber
 * ClickPlayer
@@ -33,6 +34,6 @@ These are events that can be responded to by scripts.
 * PlayerDie
 * PlayerRegen
 * PlayerResurrect
-* Skill
+* ~~Skill~~
 * Spell
 * UseObj
