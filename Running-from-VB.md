@@ -1,0 +1,2 @@
+In order to run the Server from the VB6 IDE, the files zlib.dll and script.dll must be reachable as part of your Path.
+This is because VB6 does not automatically run your project in the same folder as the project files.
