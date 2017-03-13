@@ -1,4 +1,5 @@
 Flags for Objects
+
 0. Can't Repair
 1. Indestructible
 2. Undroppable
