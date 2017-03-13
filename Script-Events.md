@@ -18,7 +18,9 @@ These are events that can be responded to by scripts.
 * GuildLeave
 * JoinGame
 * JoinMap
-* KillPlayer
+* KillPlayer(Killer, Target)
+  * When a player kills another player
+  * `PlayerDied` will also be called after with `Target`
 * Map
 * MapClick
 * MapSay
@@ -32,7 +34,9 @@ These are events that can be responded to by scripts.
 * MVMSee
 * PartGame
 * PartMap
-* PlayerDie
+* PlayerDie(Player AS LONG)
+  * Occurs whenever a player dies
+  * Will also be called after `KillPlayer` in the event of PvP
 * PlayerRegen
 * PlayerResurrect
 * ~~Skill~~
